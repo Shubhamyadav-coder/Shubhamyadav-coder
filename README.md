@@ -1,4 +1,5 @@
-<img width="736" height="701" alt="you are creator" src="https://github.com/user-attachments/assets/0453cf11-bb9c-410b-b7e1-c403db4fff9d" />
+<img width="724" height="556" alt="you are creator (1)" src="https://github.com/user-attachments/assets/0bb0c01f-3ddd-4767-949f-02a5f053b8d2" />
+
 <div align="center">Hey, I'm Shubham Yadav 👋
 Python Developer · CSE (AI & ML) Student
 Building my foundations in software development, Python and AI-powered applications.
